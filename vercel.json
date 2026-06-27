@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Matinal Cafe.dc.html"
+    }
+  ]
+}

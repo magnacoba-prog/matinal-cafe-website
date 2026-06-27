@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" data-resource-id="menuLatte" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80" data-resource-id="menuBrunch" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" data-resource-id="menuPastry" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" data-resource-id="menuClub" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=700&q=80" data-resource-id="menuTart" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=80" data-resource-id="journalCoffee" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=700&q=80" data-resource-id="journalSlow" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=80" data-resource-id="journalSourcing" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=80" data-resource-id="igCoffee" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=400&q=80" data-resource-id="igBrunch" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=400&q=80" data-resource-id="igInterior" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=400&q=80" data-resource-id="igSeasonal" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=400&q=80" data-resource-id="igBarista" />
+<meta name="ext-resource-dependency" content="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=400&q=80" data-resource-id="igStill" />
+</head>
+<body>
+<template id="__bundler_thumbnail" data-bg-color="#2C435F">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#2C435F"/>
+    <text x="600" y="380" text-anchor="middle" font-family="Georgia,serif" font-size="120" fill="#F9F8F6" letter-spacing="14">MATINAL</text>
+    <text x="600" y="450" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="30" fill="#C4876A" letter-spacing="8">CAFÉ &amp; BRUNCH</text>
+    <line x1="540" y1="500" x2="660" y2="500" stroke="#E8E4DF" stroke-width="1"/>
+  </svg>
+</template>
+<x-dc>
+<helmet>
+<title>Matinal Café &amp; Brunch Abu Dhabi — Specialty Coffee, Saadiyat</title>
+<meta name="description" content="Matinal is a specialty brunch café and coffee shop in Saadiyat Cultural District, Abu Dhabi. Organic ingredients, single-origin coffee, fresh daily pastries. Reserve your table.">
+<link rel="canonical" href="https://matinalcafe.com/">
+<meta property="og:title" content="Matinal Café &amp; Brunch — The Art of Slow Mornings in Abu Dhabi">
+<meta property="og:description" content="Specialty coffee and organic brunch in Saadiyat Cultural District, Abu Dhabi. Open daily 7:30am.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:locale" content="en_AE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;}
+  img{display:block;}
+  a{color:inherit;}
+  ::selection{background:#2C435F;color:#F9F8F6;}
+  [data-animate]{opacity:0;transform:translateY(24px);transition:opacity 600ms cubic-bezier(.25,.46,.45,.94),transform 600ms cubic-bezier(.25,.46,.45,.94);}
+  [data-animate].visible{opacity:1;transform:none;}
+  [data-stagger]>*:nth-child(1){transition-delay:0ms;}
+  [data-stagger]>*:nth-child(2){transition-delay:90ms;}
+  [data-stagger]>*:nth-child(3){transition-delay:180ms;}
+  [data-stagger]>*:nth-child(4){transition-delay:270ms;}
+  [data-stagger]>*:nth-child(5){transition-delay:360ms;}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #2C435F;outline-offset:3px;border-radius:2px;}
+  .navy-section a:focus-visible,.navy-section button:focus-visible,.navy-section input:focus-visible,.navy-section select:focus-visible,.navy-section textarea:focus-visible{outline-color:#F9F8F6;}
+  .skip-link{position:absolute;left:-9999px;top:0;background:#2C435F;color:#F9F8F6;padding:12px 20px;z-index:1000;font-family:'Work Sans',sans-serif;font-size:14px;border-radius:0 0 4px 0;}
+  .skip-link:focus{left:0;}
+  .light-input::placeholder{color:#9B9590;}
+  .navy-input::placeholder{color:rgba(249,248,246,.45);}
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-areas:"a a b c" "d e b c" "f f g h";gap:8px;grid-auto-rows:218px;}
+  @media(max-width:820px){.gallery-grid{grid-template-columns:1fr 1fr;grid-template-areas:none;grid-auto-rows:150px;gap:6px;}.gallery-item{grid-area:auto!important;}}
+  .nav-center{display:flex;}
+  .nav-burger{display:none;}
+  @media(max-width:900px){.nav-center{display:none;}.nav-reserve-desktop{display:none;}.nav-burger{display:inline-flex;}}
+  @keyframes heroFade{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:none;}}
+  @keyframes chevIn{from{opacity:0;}to{opacity:1;}}
+  @keyframes chevBounce{0%,100%{transform:translateY(0);}50%{transform:translateY(7px);}}
+  .hero-enter{animation:heroFade 800ms cubic-bezier(.25,.46,.45,.94) 200ms both;}
+  .scroll-chev{animation:chevIn 800ms ease 1400ms both;}
+  .scroll-chev svg{animation:chevBounce 2.4s ease-in-out 1600ms infinite;}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}[data-animate]{opacity:1!important;transform:none!important;}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":["CafeOrCoffeeShop","Restaurant"],"@id":"https://matinalcafe.com/#business","name":"Matinal Café & Brunch","description":"A specialty brunch café and coffee shop in Saadiyat Cultural District, Abu Dhabi. Single-origin coffee, organic brunch plates, handcrafted pastries.","url":"https://matinalcafe.com","telephone":"+971-2-XXX-XXXX","email":"hello@matinalcafe.com","servesCuisine":["Brunch","Specialty Coffee","European","Organic"],"priceRange":"$$","address":{"@type":"PostalAddress","streetAddress":"Saadiyat Cultural District","addressLocality":"Abu Dhabi","addressCountry":"AE"},"geo":{"@type":"GeoCoordinates","latitude":"24.5351","longitude":"54.4374"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday"],"opens":"07:30","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday"],"opens":"07:30","closes":"17:00"}],"sameAs":["https://instagram.com/matinalcafe","https://facebook.com/matinalcafe"],"founder":{"@type":"Person","name":"Sofia Hartmann","jobTitle":"Founder"},"potentialAction":{"@type":"ReserveAction","target":"https://matinalcafe.com/#reserve"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you take reservations at Matinal?","acceptedAnswer":{"@type":"Answer","text":"Yes. Recommended for weekends and groups of 4+. Walk-ins always welcome."}},{"@type":"Question","name":"What coffee does Matinal serve?","acceptedAnswer":{"@type":"Answer","text":"Single-origin beans from Ethiopia and Colombia, roasted locally in Abu Dhabi. Menu rotates seasonally."}},{"@type":"Question","name":"Is there parking near Matinal Café in Saadiyat?","acceptedAnswer":{"@type":"Answer","text":"Cultural District P3 is 3 minutes on foot and free on weekends."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://matinalcafe.com"}]}]}
+</script>
+</helmet>
+
+<div style="font-family:'Work Sans',system-ui,sans-serif;color:#6B6661;background:#F9F8F6;-webkit-font-smoothing:antialiased;overflow-x:hidden">
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<nav aria-label="Main navigation" style="position:fixed;top:0;left:0;right:0;z-index:900;height:72px;display:flex;align-items:center;background:{{ navBg }};border-bottom:{{ navBorder }};box-shadow:{{ navShadow }};transition:background 300ms ease,border-color 300ms ease,box-shadow 300ms ease">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px);width:100%;display:flex;align-items:center;justify-content:space-between">
+    <a href="#hero" aria-label="Matinal Café, home" style="text-decoration:none;display:flex;flex-direction:column;line-height:1">
+      <span style="font-weight:600;font-size:18px;letter-spacing:0.15em;color:{{ navLogo }};transition:color 300ms ease">MATINAL</span>
+      <span style="font-weight:300;font-size:10px;letter-spacing:0.20em;color:{{ navSub }};margin-top:4px;transition:color 300ms ease">CAFÉ &amp; BRUNCH</span>
+    </a>
+    <div class="nav-center" style="gap:40px;align-items:center">
+      <a href="#story" style="text-decoration:none;font-weight:500;font-size:14px;letter-spacing:0.04em;color:{{ navLink }};transition:color 200ms ease" style-hover="color:#3D5A7A">Story</a>
+      <a href="#menu" style="text-decoration:none;font-weight:500;font-size:14px;letter-spacing:0.04em;color:{{ navLink }};transition:color 200ms ease" style-hover="color:#3D5A7A">Menu</a>
+      <a href="#journal" style="text-decoration:none;font-weight:500;font-size:14px;letter-spacing:0.04em;color:{{ navLink }};transition:color 200ms ease" style-hover="color:#3D5A7A">Journal</a>
+    </div>
+    <a href="#reserve" class="nav-reserve-desktop" style="text-decoration:none;display:inline-flex;align-items:center;background:#2C435F;color:#F9F8F6;font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.06em;padding:13px 26px;border-radius:2px;transition:all 250ms ease" style-hover="background:#3D5A7A;transform:translateY(-1px);box-shadow:0 4px 16px rgba(44,67,95,.18)">Reserve a Table</a>
+    <button class="nav-burger" onClick="{{ toggleMenu }}" aria-label="Open menu" aria-expanded="{{ menuAria }}" style="background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:8px">
+      <span style="display:block;width:24px;height:1.5px;background:{{ navLogo }}"></span>
+      <span style="display:block;width:24px;height:1.5px;background:{{ navLogo }}"></span>
+      <span style="display:block;width:24px;height:1.5px;background:{{ navLogo }}"></span>
+    </button>
+  </div>
+</nav>
+
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position:fixed;inset:0;z-index:950;background:#F9F8F6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px">
+    <button onClick="{{ closeMenu }}" aria-label="Close menu" style="position:absolute;top:24px;right:clamp(20px,5vw,40px);background:none;border:none;cursor:pointer;font-family:'Work Sans';font-size:30px;font-weight:300;color:#2C435F;line-height:1">×</button>
+    <a href="#story" onClick="{{ closeMenu }}" style="text-decoration:none;font-family:'Libre Caslon Text',serif;font-size:30px;color:#2C435F">Story</a>
+    <a href="#menu" onClick="{{ closeMenu }}" style="text-decoration:none;font-family:'Libre Caslon Text',serif;font-size:30px;color:#2C435F">Menu</a>
+    <a href="#journal" onClick="{{ closeMenu }}" style="text-decoration:none;font-family:'Libre Caslon Text',serif;font-size:30px;color:#2C435F">Journal</a>
+    <a href="#visit" onClick="{{ closeMenu }}" style="text-decoration:none;font-family:'Libre Caslon Text',serif;font-size:30px;color:#2C435F">Visit</a>
+    <a href="#reserve" onClick="{{ closeMenu }}" style="margin-top:12px;text-decoration:none;background:#2C435F;color:#F9F8F6;font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.06em;padding:16px 32px;border-radius:2px">Reserve a Table</a>
+  </div>
+</sc-if>
+
+<main id="main">
+
+<!-- ===== SECTION 1 — HERO ===== -->
+<section id="hero" style="position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;background:#2C435F">
+  <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1900&q=80" alt="The warm sunlit interior of Matinal Café in Saadiyat Cultural District, Abu Dhabi — a quiet table set for a slow morning" fetchpriority="high" width="1900" height="1267" onError="{{ imgError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(44,67,95,.80),rgba(44,67,95,.45) 46%,rgba(44,67,95,.12))"></div>
+  <div style="position:relative;width:100%;max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div class="hero-enter" style="max-width:720px">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:rgba(249,248,246,.65);margin:0 0 22px">Saadiyat · Abu Dhabi</p>
+      <h1 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(36px,6.2vw,86px);line-height:1.05;letter-spacing:-0.02em;color:#F9F8F6;margin:0">Some mornings deserve to last a little longer.</h1>
+      <p style="font-weight:300;font-size:clamp(16px,1.6vw,20px);line-height:1.75;color:rgba(249,248,246,.85);max-width:560px;margin:28px 0 0">Matinal is a specialty café and brunch destination in the heart of Saadiyat — where every detail is chosen with intention, and every table is set for you to slow down.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:40px">
+        <a href="#reserve" style="text-decoration:none;display:inline-flex;align-items:center;background:#F9F8F6;color:#2C435F;font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.06em;padding:16px 32px;border-radius:2px;transition:all 250ms ease" style-hover="background:#E8E4DF;transform:translateY(-1px);box-shadow:0 4px 16px rgba(0,0,0,.18)">Reserve a Table</a>
+        <a href="#menu" style="text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;color:#F9F8F6;font-weight:500;font-size:14px;letter-spacing:0.04em;padding:16px 8px;transition:all 250ms ease" style-hover="text-underline-offset:6px">Explore Our Menu</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:48px;font-weight:300;font-size:13px;color:rgba(249,248,246,.65)">
+        <span>Locally Roasted Coffee</span><span style="opacity:.45">|</span><span>Fresh Daily Pastries</span><span style="opacity:.45">|</span><span>Organic Ingredients</span><span style="opacity:.45">|</span><span>Open 8am Daily</span>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-chev" style="position:absolute;bottom:28px;left:50%;transform:translateX(-50%)" aria-hidden="true">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="rgba(249,248,246,.55)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+  </div>
+</section>
+
+<!-- ===== SECTION 2 — BRAND STORY ===== -->
+<section id="story" style="background:#F9F8F6;padding:clamp(72px,10vw,140px) 0">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(40px,5vw,72px);align-items:center">
+      <div data-animate style="flex:1.4 1 360px;min-width:300px">
+        <div style="border-radius:16px;overflow:hidden;background:#DDD6CE;aspect-ratio:4/5;max-height:620px">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=80" alt="Sofia Hartmann, founder of Matinal Café, in the Saadiyat kitchen — specialty coffee brunch café, Abu Dhabi" loading="lazy" decoding="async" width="800" height="1000" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover">
+        </div>
+      </div>
+      <div data-animate style="flex:1 1 340px;min-width:280px;max-width:520px">
+        <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 18px">Our Story</p>
+        <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#2C435F;margin:0 0 28px">We built this café because mornings deserve more than rushing.</h2>
+        <p style="font-weight:300;font-size:18px;line-height:1.75;color:#6B6661;margin:0 0 20px">Matinal began with a simple observation — that the best part of any day was the hour before it properly started. Before the emails, before the appointments, before the noise. That quiet window where coffee meant something.</p>
+        <p style="font-weight:300;font-size:18px;line-height:1.75;color:#6B6661;margin:0 0 20px">Sofia Hartmann spent eleven years in boutique hospitality across Copenhagen and Paris before settling in Abu Dhabi. She found a city full of remarkable people who moved too fast. Matinal is her answer to that.</p>
+        <p style="font-weight:300;font-size:18px;line-height:1.75;color:#6B6661;margin:0 0 28px">Everything here is chosen for the same reason: because it makes the morning better. Our coffee is roasted locally by a single-origin roaster we've known for years. Our pastries are made before sunrise. Our ingredients come from farms with names we can actually remember.</p>
+        <a href="#values" style="text-decoration:underline;text-underline-offset:3px;color:#2C435F;font-weight:500;font-size:14px;letter-spacing:0.04em;transition:all 250ms ease" style-hover="color:#3D5A7A;text-underline-offset:5px">Read Our Full Story →</a>
+        <div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:36px;padding-top:28px;border-top:1px solid #E8E4DF;font-weight:300;font-size:13px;color:#9B9590">
+          <span>Est. 2022</span><span style="opacity:.5">·</span><span>Saadiyat, Abu Dhabi</span><span style="opacity:.5">·</span><span>Single-Origin Coffee</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 3 — SIGNATURE MENU ===== -->
+<section id="menu" style="background:#E8E4DF;padding:clamp(72px,10vw,140px) 0">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="max-width:620px;margin:0 auto;text-align:center">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 18px">Our Signatures</p>
+      <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#2C435F;margin:0 0 24px">Five reasons to stay a little longer.</h2>
+      <p style="font-weight:300;font-size:18px;line-height:1.75;color:#6B6661;margin:0">We don't serve a hundred options. We serve five things exceptionally well. Each dish and every drink reflects the same care — chosen ingredients, deliberate preparation, and the belief that the best meals are never rushed.</p>
+    </div>
+    <div data-stagger style="display:flex;flex-wrap:wrap;gap:24px;justify-content:center;margin-top:64px">
+      <sc-for list="{{ menuItems }}" as="item" hint-placeholder-count="5">
+        <article data-animate style="flex:1 1 300px;max-width:368px;background:#F9F8F6;border:1px solid #E8E4DF;border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(107,102,97,.06);transition:transform 300ms ease,box-shadow 300ms ease;display:flex;flex-direction:column" style-hover="transform:translateY(-4px);box-shadow:0 8px 32px rgba(44,67,95,.10)">
+          <div style="height:280px;background:#DDD6CE;overflow:hidden">
+            <img src="{{ item.img }}" alt="{{ item.alt }}" loading="lazy" decoding="async" width="600" height="560" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover;transition:transform 500ms ease" style-hover="transform:scale(1.04)">
+          </div>
+          <div style="padding:28px 28px 32px;display:flex;flex-direction:column;gap:12px;flex:1">
+            <span style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A">{{ item.cat }}</span>
+            <h3 style="font-family:'Work Sans';font-weight:500;font-size:22px;line-height:1.3;letter-spacing:0.01em;color:#2C435F;margin:0">{{ item.title }}</h3>
+            <p style="font-weight:300;font-size:15px;line-height:1.65;color:#6B6661;margin:0">{{ item.desc }}</p>
+            <p style="font-style:italic;font-family:'Libre Caslon Text',serif;font-size:15px;line-height:1.55;color:#7A8C75;margin:8px 0 0">{{ item.pairing }}</p>
+            <p style="font-weight:400;font-size:13px;color:#9B9590;margin:auto 0 0;padding-top:14px">{{ item.price }}</p>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+    <div data-animate style="text-align:center;margin-top:56px">
+      <a href="#reserve" style="text-decoration:none;display:inline-flex;align-items:center;background:transparent;color:#2C435F;border:1px solid #2C435F;font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.06em;padding:15px 31px;border-radius:2px;transition:all 250ms ease" style-hover="background:#F0EDE9">View Full Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 4 — SEASONAL ===== -->
+<section id="seasonal" style="position:relative;background:#2C435F;padding:clamp(72px,9vw,120px) 0;overflow:hidden">
+  <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=1700&q=80" alt="A summer brunch table at Matinal Café — seasonal menu with fresh organic ingredients, Saadiyat, Abu Dhabi" loading="lazy" decoding="async" width="1700" height="1133" onError="{{ imgError }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+  <div style="position:absolute;inset:0;background:linear-gradient(75deg,rgba(44,67,95,.35),rgba(44,67,95,.05) 55%,transparent)"></div>
+  <div style="position:relative;max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px);display:flex;justify-content:flex-end">
+    <div data-animate style="background:rgba(249,248,246,.96);border:1px solid #E8E4DF;border-radius:16px;padding:clamp(28px,4vw,44px);max-width:500px;width:100%;box-shadow:0 12px 48px rgba(44,67,95,.18)">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 14px">This Season</p>
+      <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(26px,2.6vw,34px);line-height:1.2;letter-spacing:-0.01em;color:#2C435F;margin:0 0 22px">The Summer Brunch Collection is here.</h2>
+      <p style="font-weight:600;font-size:12px;letter-spacing:0.10em;text-transform:uppercase;color:#7A8C75;margin:0 0 24px;padding-bottom:20px;border-bottom:1px solid #E8E4DF">Summer 2026 · Seasonal Menu</p>
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <sc-for list="{{ seasonalItems }}" as="s" hint-placeholder-count="4">
+          <div>
+            <h3 style="font-family:'Work Sans';font-weight:500;font-size:17px;color:#2C435F;margin:0 0 5px">{{ s.title }}</h3>
+            <p style="font-weight:300;font-size:14px;line-height:1.6;color:#6B6661;margin:0">{{ s.desc }}</p>
+          </div>
+        </sc-for>
+      </div>
+      <p style="font-style:italic;font-family:'Libre Caslon Text',serif;font-size:14px;line-height:1.55;color:#6B6661;margin:26px 0 24px">Seasonal items rotate with the harvest. Ask your server what's arrived this week.</p>
+      <a href="#reserve" style="text-decoration:none;display:inline-flex;align-items:center;background:#2C435F;color:#F9F8F6;font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.06em;padding:16px 32px;border-radius:2px;transition:all 250ms ease" style-hover="background:#3D5A7A;transform:translateY(-1px);box-shadow:0 4px 16px rgba(44,67,95,.18)">See This Week's Specials</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 5 — WHY WE EXIST ===== -->
+<section id="values" class="navy-section" style="background:#2C435F;padding:clamp(80px,11vw,160px) 0">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="max-width:680px;margin:0 auto;text-align:center">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:rgba(249,248,246,.55);margin:0 0 28px">A Note From Us</p>
+      <p style="font-family:'Libre Caslon Text',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(28px,4vw,52px);line-height:1.18;letter-spacing:-0.01em;color:#F9F8F6;margin:0 0 32px">"We believe every morning is worth setting the table for."</p>
+      <p style="font-weight:300;font-size:18px;line-height:1.75;color:rgba(249,248,246,.80);max-width:640px;margin:0 auto">Not every café needs to be fast. Some of them can afford to be deliberate. To use real butter. To train their baristas properly. To source their eggs from a farm with a name you can actually remember. We built Matinal for the people who know the difference.</p>
+    </div>
+    <div data-stagger style="display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,64px);justify-content:center;margin-top:80px">
+      <div data-animate style="flex:1 1 240px;max-width:280px;text-align:center">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F9F8F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 20px"><path d="M5 21c0-9 6-15 15-16-1 9-7 16-15 16z"/><path d="M5 21c3.5-5 7.5-8.5 12.5-10.5"/></svg>
+        <h3 style="font-family:'Work Sans';font-weight:500;font-size:20px;color:#F9F8F6;margin:0 0 12px">Sourced with Purpose</h3>
+        <p style="font-weight:300;font-size:14px;line-height:1.65;color:rgba(249,248,246,.72);margin:0">Every ingredient has a story. We work directly with suppliers who prioritize quality over volume.</p>
+      </div>
+      <div data-animate style="flex:1 1 240px;max-width:280px;text-align:center">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F9F8F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 20px"><path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8z"/><path d="M17 9h2a2.5 2.5 0 0 1 0 5h-2"/><path d="M7.5 2.5v2M10.5 2.5v2M13.5 2.5v2"/></svg>
+        <h3 style="font-family:'Work Sans';font-weight:500;font-size:20px;color:#F9F8F6;margin:0 0 12px">Roasted for Flavour</h3>
+        <p style="font-weight:300;font-size:14px;line-height:1.65;color:rgba(249,248,246,.72);margin:0">Our beans are single-origin, roasted locally by people who have obsessed over the process for years.</p>
+      </div>
+      <div data-animate style="flex:1 1 240px;max-width:280px;text-align:center">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F9F8F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 20px"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        <h3 style="font-family:'Work Sans';font-weight:500;font-size:20px;color:#F9F8F6;margin:0 0 12px">Made Before You Arrive</h3>
+        <p style="font-weight:300;font-size:14px;line-height:1.65;color:rgba(249,248,246,.72);margin:0">Our kitchen begins before sunrise so that nothing you eat was ever waiting too long for you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 6 — THE EXPERIENCE ===== -->
+<section id="experience" style="background:#E8E4DF;padding:clamp(72px,10vw,140px) 0">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(40px,5vw,72px);align-items:center">
+      <div data-animate style="flex:1 1 360px;min-width:300px;order:1">
+        <div style="border-radius:16px;overflow:hidden;background:#D5CFC8;aspect-ratio:1/1;max-height:600px">
+          <img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=1100&q=80" alt="Sunlight falling across an oak table and ceramic cup inside Matinal Café, Saadiyat — the morning atmosphere" loading="lazy" decoding="async" width="1000" height="1000" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover">
+        </div>
+      </div>
+      <div data-animate style="flex:1 1 360px;min-width:300px;max-width:540px;order:2">
+        <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 18px">The Atmosphere</p>
+        <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#2C435F;margin:0 0 28px">This is what it feels like to arrive early.</h2>
+        <p style="font-weight:300;font-size:17px;line-height:1.75;color:#6B6661;margin:0 0 18px">The light through the east-facing windows does something beautiful between 8 and 10am. It falls across the oak tables at an angle that makes the whole room feel warm. The music is low enough that you can hear the conversation at the next table if you want to — or ignore it entirely if you don't.</p>
+        <p style="font-weight:300;font-size:17px;line-height:1.75;color:#6B6661;margin:0 0 18px">The scent that greets you at the door isn't manufactured or diffused. It's coffee being ground and bread being pulled from the oven. Things that are actually happening, not performed for your benefit.</p>
+        <p style="font-weight:300;font-size:17px;line-height:1.75;color:#6B6661;margin:0 0 28px">We've thought about every detail — the chairs, the tables, the cups (hand-thrown ceramic, never uniform, always beautiful in their imperfection). Matinal isn't a destination. It's a ritual you didn't know you were missing.</p>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px">
+          <li style="font-weight:300;font-size:15px;color:#6B6661">— Morning light from 8am to noon</li>
+          <li style="font-weight:300;font-size:15px;color:#6B6661">— Natural materials: oak, linen, hand-thrown ceramic</li>
+          <li style="font-weight:300;font-size:15px;color:#6B6661">— Music chosen for calm and focus</li>
+          <li style="font-weight:300;font-size:15px;color:#6B6661">— Private booths and communal neighbourhood tables</li>
+          <li style="font-weight:300;font-size:15px;color:#6B6661">— Wi-Fi available — we won't rush you</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 7 — GALLERY ===== -->
+<section id="gallery" style="background:#F9F8F6;padding:clamp(72px,10vw,140px) 0">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="text-align:center;max-width:620px;margin:0 auto 56px">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 18px">Inside Matinal</p>
+      <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#2C435F;margin:0">Some things are better seen than described.</h2>
+    </div>
+    <div data-animate class="gallery-grid">
+      <div class="gallery-item" style="grid-area:a;background:#DDD6CE;border-radius:6px;overflow:hidden"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1100&q=80" alt="Sunlit dining area inside Matinal Café — oak tables, ceramic cups, morning light, Saadiyat" loading="lazy" decoding="async" width="1100" height="440" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="gallery-item" style="grid-area:b;background:#DDD6CE;border-radius:6px;overflow:hidden"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=700&q=80" alt="Barista carefully preparing a pour-over at Matinal, Abu Dhabi" loading="lazy" decoding="async" width="520" height="700" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="gallery-item" style="grid-area:c;background:#DDD6CE;border-radius:6px;overflow:hidden"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=700&q=80" alt="The fig and honey tart — Matinal's handcrafted signature dessert" loading="lazy" decoding="async" width="520" height="700" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="gallery-item" style="grid-area:d;background:#DDD6CE;border-radius:6px;overflow:hidden"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80" alt="Freshly baked croissants at Matinal Café — made before sunrise every morning" loading="lazy" decoding="async" width="500" height="440" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="gallery-item" style="grid-area:e;background:#DDD6CE;border-radius:6px;overflow:hidden"><img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80" alt="Hand-thrown ceramic latte cup on an oak table at Matinal Café" loading="lazy" decoding="async" width="500" height="440" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="gallery-item" style="grid-area:f;background:#DDD6CE;border-radius:6px;overflow:hidden"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=80" alt="Matinal Café exterior entrance, Saadiyat Cultural District, Abu Dhabi — specialty coffee and brunch" loading="lazy" decoding="async" width="1100" height="440" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="gallery-item" style="grid-area:g;background:#DDD6CE;border-radius:6px;overflow:hidden"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80" alt="Two friends enjoying brunch together at Matinal Café, Saadiyat" loading="lazy" decoding="async" width="600" height="440" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="gallery-item" style="grid-area:h;background:#DDD6CE;border-radius:6px;overflow:hidden"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Morning light through a window, small plant, empty cup — Matinal" loading="lazy" decoding="async" width="500" height="440" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover"></div>
+    </div>
+    <div data-animate style="text-align:center;margin-top:48px">
+      <a href="#instagram" style="text-decoration:underline;text-underline-offset:3px;color:#2C435F;font-weight:500;font-size:14px;letter-spacing:0.04em;transition:all 250ms ease" style-hover="color:#3D5A7A;text-underline-offset:5px">Follow @matinalcafe →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 8 — TESTIMONIALS ===== -->
+<section id="testimonials" style="background:#E8E4DF;padding:clamp(72px,10vw,140px) 0">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="text-align:center;max-width:640px;margin:0 auto 48px">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 18px">What Guests Say</p>
+      <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#2C435F;margin:0">Words we didn't write but are proud to share.</h2>
+    </div>
+    <div data-animate style="max-width:760px;margin:0 auto">
+      <div aria-live="polite" style="position:relative;background:#F9F8F6;border:1px solid #E8E4DF;border-radius:20px;padding:clamp(32px,5vw,56px)">
+        <span aria-hidden="true" style="font-family:'Libre Caslon Text',serif;font-style:italic;font-size:80px;line-height:0.6;color:#C4876A;display:block;height:42px">“</span>
+        <p style="font-family:'Libre Caslon Text',serif;font-style:italic;font-weight:400;font-size:clamp(18px,2vw,22px);line-height:1.6;color:#2C435F;margin:0">{{ tQuote }}</p>
+        <p style="font-weight:500;font-size:14px;color:#6B6661;margin:32px 0 0">{{ tName }}</p>
+        <div aria-hidden="true" style="color:#C4876A;font-size:16px;letter-spacing:2px;margin-top:10px">★★★★★</div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;gap:24px;margin-top:32px">
+        <button onClick="{{ prevT }}" aria-label="Previous testimonial" style="background:none;border:1px solid #D5CFC8;border-radius:50%;width:42px;height:42px;cursor:pointer;color:#2C435F;display:inline-flex;align-items:center;justify-content:center;transition:all 200ms ease" style-hover="border-color:#2C435F;background:#F9F8F6">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div style="display:flex;gap:10px;align-items:center">
+          <sc-for list="{{ dots }}" as="dot" hint-placeholder-count="3">
+            <button onClick="{{ dot.go }}" aria-label="{{ dot.label }}" style="width:9px;height:9px;border-radius:50%;border:none;cursor:pointer;padding:0;background:{{ dot.bg }};transition:background 250ms ease"></button>
+          </sc-for>
+        </div>
+        <button onClick="{{ nextT }}" aria-label="Next testimonial" style="background:none;border:1px solid #D5CFC8;border-radius:50%;width:42px;height:42px;cursor:pointer;color:#2C435F;display:inline-flex;align-items:center;justify-content:center;transition:all 200ms ease" style-hover="border-color:#2C435F;background:#F9F8F6">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 9 — JOURNAL ===== -->
+<section id="journal" style="background:#F9F8F6;padding:clamp(72px,10vw,140px) 0">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="text-align:center;max-width:600px;margin:0 auto 60px">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 18px">The Journal</p>
+      <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#2C435F;margin:0 0 22px">Stories from our kitchen, our farmers, and our mornings.</h2>
+      <p style="font-weight:300;font-size:17px;line-height:1.7;color:#6B6661;margin:0">The Matinal Journal is where we share what we've learned from years of caring about coffee and food. No sponsored posts. No algorithms. Just things worth reading.</p>
+    </div>
+    <div data-stagger style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px">
+      <sc-for list="{{ journalItems }}" as="a" hint-placeholder-count="3">
+        <article data-animate>
+          <div style="height:240px;border-radius:12px;overflow:hidden;background:#DDD6CE">
+            <img src="{{ a.img }}" alt="{{ a.alt }}" loading="lazy" decoding="async" width="500" height="480" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover;transition:transform 400ms ease" style-hover="transform:scale(1.03)">
+          </div>
+          <div style="padding-top:20px">
+            <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px">
+              <span style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A">{{ a.cat }}</span>
+              <span style="font-weight:300;font-size:12px;color:#9B9590">{{ a.read }}</span>
+            </div>
+            <h3 style="font-family:'Work Sans';font-weight:500;font-size:21px;line-height:1.3;color:#2C435F;margin:0 0 12px">{{ a.title }}</h3>
+            <p style="font-weight:300;font-size:15px;line-height:1.65;color:#6B6661;margin:0 0 16px">{{ a.summary }}</p>
+            <a href="#journal" style="text-decoration:underline;text-underline-offset:3px;color:#2C435F;font-weight:500;font-size:14px;letter-spacing:0.04em;transition:all 250ms ease" style-hover="color:#3D5A7A;text-underline-offset:5px">Read Article →</a>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+    <div data-animate style="text-align:center;margin-top:56px">
+      <a href="#journal" style="text-decoration:none;display:inline-flex;align-items:center;background:transparent;color:#2C435F;border:1px solid #2C435F;font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.06em;padding:15px 31px;border-radius:2px;transition:all 250ms ease" style-hover="background:#F0EDE9">Visit The Journal</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 10 — VISIT US ===== -->
+<section id="visit" style="background:#E8E4DF;padding:clamp(72px,10vw,140px) 0">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="text-align:center;max-width:600px;margin:0 auto 56px">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 18px">Find Us</p>
+      <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#2C435F;margin:0">Matinal is waiting for you.</h2>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(32px,4vw,56px);align-items:stretch">
+      <div data-animate style="flex:1 1 320px;min-width:280px">
+        <div style="margin-bottom:32px">
+          <h3 style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#2C435F;margin:0 0 14px">Opening Hours</h3>
+          <div style="font-weight:300;font-size:15px;line-height:2;color:#6B6661">
+            <div style="display:flex;justify-content:space-between;max-width:340px"><span>Monday – Friday</span><span>8:00 AM – 6:00 PM</span></div>
+            <div style="display:flex;justify-content:space-between;max-width:340px"><span>Saturday</span><span>7:30 AM – 7:00 PM</span></div>
+            <div style="display:flex;justify-content:space-between;max-width:340px"><span>Sunday</span><span>7:30 AM – 5:00 PM</span></div>
+          </div>
+          <p style="font-style:italic;font-family:'Libre Caslon Text',serif;font-size:13px;color:#9B9590;margin:8px 0 0">Kitchen closes 30 minutes before closing.</p>
+        </div>
+        <div style="margin-bottom:32px">
+          <h3 style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#2C435F;margin:0 0 14px">Address</h3>
+          <p style="font-weight:300;font-size:15px;line-height:1.7;color:#6B6661;margin:0">Matinal Café &amp; Brunch<br>Saadiyat Cultural District<br>Abu Dhabi, UAE</p>
+        </div>
+        <div style="margin-bottom:32px">
+          <h3 style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#2C435F;margin:0 0 14px">Nearby</h3>
+          <ul style="list-style:none;padding:0;margin:0;font-weight:300;font-size:15px;line-height:1.9;color:#6B6661">
+            <li>· 5 min walk from Louvre Abu Dhabi</li>
+            <li>· 10 min from Saadiyat Beach Club</li>
+            <li>· Adjacent to NYU Abu Dhabi campus</li>
+          </ul>
+        </div>
+        <div style="margin-bottom:32px">
+          <h3 style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#2C435F;margin:0 0 14px">Contact</h3>
+          <p style="font-weight:300;font-size:15px;line-height:1.8;color:#6B6661;margin:0">
+            <a href="tel:+97120000000" style="color:#6B6661;text-decoration:none">+971 2 XXX XXXX</a><br>
+            <a href="mailto:hello@matinalcafe.com" style="color:#2C435F;text-decoration:underline;text-underline-offset:3px">hello@matinalcafe.com</a>
+          </p>
+        </div>
+        <a href="#reserve" style="text-decoration:none;display:inline-flex;align-items:center;background:#2C435F;color:#F9F8F6;font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.06em;padding:16px 32px;border-radius:2px;transition:all 250ms ease" style-hover="background:#3D5A7A;transform:translateY(-1px);box-shadow:0 4px 16px rgba(44,67,95,.18)">Reserve a Table</a>
+      </div>
+      <div data-animate style="flex:1.1 1 340px;min-width:280px">
+        <sc-if value="{{ mapOn }}" hint-placeholder-val="{{ true }}">
+          <iframe title="Map of Matinal Café, Saadiyat Cultural District, Abu Dhabi" src="https://www.google.com/maps?q=Saadiyat+Cultural+District,+Abu+Dhabi&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:clamp(280px,40vw,440px);border:1px solid #D5CFC8;border-radius:16px;display:block"></iframe>
+        </sc-if>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 11 — FAQ ===== -->
+<section id="faq" style="background:#F9F8F6;padding:clamp(72px,10vw,140px) 0">
+  <div style="max-width:760px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="text-align:center;max-width:680px;margin:0 auto 48px">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 18px">Questions</p>
+      <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#2C435F;margin:0 0 22px">A few things people often ask.</h2>
+      <p style="font-weight:300;font-size:17px;line-height:1.7;color:#6B6661;margin:0">If something's not covered here, our team would genuinely love to answer it.</p>
+    </div>
+    <div data-animate style="border-top:1px solid #E8E4DF">
+      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="8">
+        <div style="border-bottom:1px solid #E8E4DF">
+          <button onClick="{{ f.toggle }}" aria-expanded="{{ f.aria }}" style="width:100%;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 4px;text-align:left">
+            <span style="font-family:'Work Sans';font-weight:500;font-size:18px;color:#2C435F">{{ f.q }}</span>
+            <span aria-hidden="true" style="font-family:'Work Sans';font-weight:300;font-size:24px;color:#C4876A;line-height:1;flex-shrink:0">{{ f.sign }}</span>
+          </button>
+          <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+            <p style="font-weight:300;font-size:16px;line-height:1.7;color:#6B6661;margin:0;padding:0 4px 28px;max-width:660px">{{ f.a }}</p>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 12 — RESERVATION ===== -->
+<section id="reserve" class="navy-section" style="background:#2C435F;padding:clamp(80px,11vw,160px) 0">
+  <div style="max-width:640px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="text-align:center;margin-bottom:48px">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:rgba(249,248,246,.55);margin:0 0 18px">Reservations</p>
+      <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#F9F8F6;margin:0 0 20px">Reserve your table.</h2>
+      <p style="font-weight:300;font-size:16px;line-height:1.7;color:rgba(249,248,246,.75);margin:0;max-width:520px;margin:0 auto">We hold reservations up to 30 days in advance. Walk-ins always welcome. For groups of 6+, email <a href="mailto:groups@matinalcafe.com" style="color:#F9F8F6;text-decoration:underline;text-underline-offset:3px">groups@matinalcafe.com</a></p>
+    </div>
+    <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+      <div role="status" aria-live="polite" data-animate style="background:rgba(249,248,246,.10);border:1px solid rgba(249,248,246,.25);border-radius:16px;padding:48px;text-align:center">
+        <p style="font-family:'Libre Caslon Text',serif;font-style:italic;font-size:24px;color:#F9F8F6;margin:0 0 12px">Thank you — your table is requested.</p>
+        <p style="font-weight:300;font-size:15px;color:rgba(249,248,246,.75);margin:0">We'll confirm by email shortly. We're looking forward to a slow morning with you.</p>
+      </div>
+    </sc-if>
+    <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+    <form data-animate onSubmit="{{ onSubmit }}" novalidate="true" style="display:flex;flex-direction:column;gap:18px">
+      <div style="display:flex;flex-wrap:wrap;gap:18px">
+        <div style="flex:1 1 200px;display:flex;flex-direction:column;gap:8px">
+          <label for="r-first" style="font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(249,248,246,.70)">First Name <span style="color:#C4876A">*</span></label>
+          <input id="r-first" type="text" required="true" aria-required="true" class="navy-input" style="background:rgba(249,248,246,.10);border:1px solid rgba(249,248,246,.25);border-radius:6px;padding:14px 18px;min-height:44px;font-family:'Work Sans';font-size:15px;color:#F9F8F6;transition:all 200ms ease" style-focus="border-color:rgba(249,248,246,.70);box-shadow:0 0 0 3px rgba(249,248,246,.12)">
+        </div>
+        <div style="flex:1 1 200px;display:flex;flex-direction:column;gap:8px">
+          <label for="r-last" style="font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(249,248,246,.70)">Last Name <span style="color:#C4876A">*</span></label>
+          <input id="r-last" type="text" required="true" aria-required="true" class="navy-input" style="background:rgba(249,248,246,.10);border:1px solid rgba(249,248,246,.25);border-radius:6px;padding:14px 18px;min-height:44px;font-family:'Work Sans';font-size:15px;color:#F9F8F6;transition:all 200ms ease" style-focus="border-color:rgba(249,248,246,.70);box-shadow:0 0 0 3px rgba(249,248,246,.12)">
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:18px">
+        <div style="flex:1 1 200px;display:flex;flex-direction:column;gap:8px">
+          <label for="r-email" style="font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(249,248,246,.70)">Email Address <span style="color:#C4876A">*</span></label>
+          <input id="r-email" type="email" required="true" aria-required="true" class="navy-input" style="background:rgba(249,248,246,.10);border:1px solid rgba(249,248,246,.25);border-radius:6px;padding:14px 18px;min-height:44px;font-family:'Work Sans';font-size:15px;color:#F9F8F6;transition:all 200ms ease" style-focus="border-color:rgba(249,248,246,.70);box-shadow:0 0 0 3px rgba(249,248,246,.12)">
+        </div>
+        <div style="flex:1 1 200px;display:flex;flex-direction:column;gap:8px">
+          <label for="r-phone" style="font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(249,248,246,.70)">Phone Number</label>
+          <input id="r-phone" type="tel" class="navy-input" style="background:rgba(249,248,246,.10);border:1px solid rgba(249,248,246,.25);border-radius:6px;padding:14px 18px;min-height:44px;font-family:'Work Sans';font-size:15px;color:#F9F8F6;transition:all 200ms ease" style-focus="border-color:rgba(249,248,246,.70);box-shadow:0 0 0 3px rgba(249,248,246,.12)">
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:18px">
+        <div style="flex:1 1 140px;display:flex;flex-direction:column;gap:8px">
+          <label for="r-date" style="font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(249,248,246,.70)">Date</label>
+          <input id="r-date" type="date" class="navy-input" style="background:rgba(249,248,246,.10);border:1px solid rgba(249,248,246,.25);border-radius:6px;padding:14px 18px;min-height:44px;font-family:'Work Sans';font-size:15px;color:#F9F8F6;color-scheme:dark;transition:all 200ms ease" style-focus="border-color:rgba(249,248,246,.70);box-shadow:0 0 0 3px rgba(249,248,246,.12)">
+        </div>
+        <div style="flex:1 1 140px;display:flex;flex-direction:column;gap:8px">
+          <label for="r-time" style="font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(249,248,246,.70)">Time</label>
+          <select id="r-time" class="navy-input" style="background:rgba(249,248,246,.10);border:1px solid rgba(249,248,246,.25);border-radius:6px;padding:14px 18px;min-height:44px;font-family:'Work Sans';font-size:15px;color:#F9F8F6;color-scheme:dark;transition:all 200ms ease" style-focus="border-color:rgba(249,248,246,.70);box-shadow:0 0 0 3px rgba(249,248,246,.12)">
+            <option>8:00 AM</option><option>8:30 AM</option><option>9:00 AM</option><option>9:30 AM</option><option>10:00 AM</option><option>10:30 AM</option><option>11:00 AM</option><option>11:30 AM</option><option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option><option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option><option>5:30 PM</option>
+          </select>
+        </div>
+        <div style="flex:1 1 140px;display:flex;flex-direction:column;gap:8px">
+          <label for="r-guests" style="font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(249,248,246,.70)">Guests</label>
+          <select id="r-guests" class="navy-input" style="background:rgba(249,248,246,.10);border:1px solid rgba(249,248,246,.25);border-radius:6px;padding:14px 18px;min-height:44px;font-family:'Work Sans';font-size:15px;color:#F9F8F6;color-scheme:dark;transition:all 200ms ease" style-focus="border-color:rgba(249,248,246,.70);box-shadow:0 0 0 3px rgba(249,248,246,.12)">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>10+</option>
+          </select>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <label for="r-notes" style="font-weight:600;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:rgba(249,248,246,.70)">Special Requests</label>
+        <textarea id="r-notes" rows="3" placeholder="Dietary needs, special occasions, accessibility" class="navy-input" style="background:rgba(249,248,246,.10);border:1px solid rgba(249,248,246,.25);border-radius:6px;padding:14px 18px;font-family:'Work Sans';font-size:15px;color:#F9F8F6;resize:vertical;transition:all 200ms ease" style-focus="border-color:rgba(249,248,246,.70);box-shadow:0 0 0 3px rgba(249,248,246,.12)"></textarea>
+      </div>
+      <label for="r-agree" style="display:flex;align-items:flex-start;gap:12px;cursor:pointer;font-weight:300;font-size:14px;color:rgba(249,248,246,.75);line-height:1.5">
+        <input id="r-agree" type="checkbox" required="true" aria-required="true" style="margin-top:3px;width:18px;height:18px;accent-color:#F9F8F6;flex-shrink:0">
+        <span>I agree that Matinal Café may contact me about this reservation.</span>
+      </label>
+      <button type="submit" style="margin-top:8px;background:#F9F8F6;color:#2C435F;border:none;cursor:pointer;font-family:'Work Sans';font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.06em;padding:18px 32px;border-radius:2px;transition:all 250ms ease" style-hover="background:#E8E4DF;transform:translateY(-1px);box-shadow:0 4px 16px rgba(0,0,0,.2)">Reserve My Table</button>
+      <p style="font-weight:300;font-size:14px;color:rgba(249,248,246,.65);text-align:center;margin:8px 0 0">Prefer to call? <a href="tel:+97120000000" style="color:#F9F8F6;text-decoration:underline;text-underline-offset:3px">+971 2 XXX XXXX</a> · Monday–Sunday, 8am–6pm</p>
+    </form>
+    </sc-if>
+  </div>
+</section>
+
+<!-- ===== SECTION 13 — INSTAGRAM ===== -->
+<section id="instagram" style="background:#E8E4DF;padding:clamp(72px,10vw,140px) 0">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="text-align:center;max-width:600px;margin:0 auto 48px">
+      <p style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#C4876A;margin:0 0 18px">@matinalcafe</p>
+      <h2 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,46px);line-height:1.15;letter-spacing:-0.01em;color:#2C435F;margin:0 0 22px">The mornings, as they happen.</h2>
+      <p style="font-weight:300;font-size:17px;line-height:1.7;color:#6B6661;margin:0">Follow along for seasonal updates, daily specials, and the occasional look inside our kitchen.</p>
+    </div>
+    <div data-animate style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px">
+      <sc-for list="{{ instaItems }}" as="ig" hint-placeholder-count="6">
+        <a href="https://instagram.com/matinalcafe" aria-label="View on Instagram" style="position:relative;display:block;aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:#D5CFC8;text-decoration:none" style-hover="">
+          <img src="{{ ig.img }}" alt="{{ ig.alt }}" loading="lazy" decoding="async" width="400" height="400" onError="{{ imgError }}" style="width:100%;height:100%;object-fit:cover">
+          <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(249,248,246,0);opacity:0;transition:all 250ms ease" style-hover="background:rgba(249,248,246,.30);opacity:1">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2C435F" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#2C435F" stroke="none"/></svg>
+          </span>
+        </a>
+      </sc-for>
+    </div>
+    <div data-animate style="text-align:center;margin-top:48px">
+      <a href="https://instagram.com/matinalcafe" style="text-decoration:none;display:inline-flex;align-items:center;background:transparent;color:#2C435F;border:1px solid #2C435F;font-weight:500;font-size:14px;text-transform:uppercase;letter-spacing:0.06em;padding:15px 31px;border-radius:2px;transition:all 250ms ease" style-hover="background:rgba(44,67,95,.06)">Follow @matinalcafe on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SECTION 14 — MAP ===== -->
+<section id="map" style="background:#F9F8F6;padding-top:clamp(56px,8vw,96px)">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div data-animate style="text-align:center;max-width:600px;margin:0 auto 40px">
+      <h3 style="font-family:'Libre Caslon Text',Georgia,serif;font-weight:400;font-size:clamp(24px,2.6vw,32px);line-height:1.2;color:#2C435F;margin:0 0 12px">Come find us.</h3>
+      <p style="font-weight:400;font-size:14px;line-height:1.6;color:#6B6661;margin:0">Saadiyat Cultural District, Abu Dhabi, UAE · Open daily from 7:30am</p>
+    </div>
+  </div>
+  <sc-if value="{{ mapOn }}" hint-placeholder-val="{{ true }}">
+    <iframe title="Map showing Matinal Café location in Saadiyat Cultural District, Abu Dhabi" src="https://www.google.com/maps?q=Saadiyat+Cultural+District,+Abu+Dhabi&z=13&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:clamp(280px,38vw,480px);border:none;border-top:1px solid #E8E4DF;display:block"></iframe>
+  </sc-if>
+  <div style="max-width:1280px;margin:0 auto;padding:28px clamp(20px,5vw,40px)">
+    <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px;font-weight:300;font-size:14px;color:#6B6661">
+      <span>5 min · Louvre Abu Dhabi</span><span style="opacity:.5">|</span><span>Parking: P3 Cultural District</span><span style="opacity:.5">|</span><a href="mailto:hello@matinalcafe.com" style="color:#2C435F;text-decoration:underline;text-underline-offset:3px">hello@matinalcafe.com</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== SECTION 15 — FOOTER ===== -->
+<footer id="footer" class="navy-section" aria-label="Site footer" style="background:#2C435F;padding:80px 0 48px">
+  <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,40px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:48px">
+      <div>
+        <div style="font-weight:600;font-size:18px;letter-spacing:0.15em;color:#F9F8F6">MATINAL</div>
+        <p style="font-family:'Libre Caslon Text',serif;font-style:italic;font-size:16px;color:rgba(249,248,246,.70);margin:14px 0 22px">The Art of Slow Mornings.</p>
+        <p style="font-weight:300;font-size:14px;line-height:1.9;color:rgba(249,248,246,.70);margin:0">
+          <a href="mailto:hello@matinalcafe.com" style="color:rgba(249,248,246,.70);text-decoration:none">hello@matinalcafe.com</a><br>
+          <a href="tel:+97120000000" style="color:rgba(249,248,246,.70);text-decoration:none">+971 2 XXX XXXX</a>
+        </p>
+      </div>
+      <div>
+        <h3 style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#F9F8F6;margin:0 0 18px">Navigate</h3>
+        <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px">
+          <li><a href="#story" style="font-weight:300;font-size:14px;color:rgba(249,248,246,.70);text-decoration:none;transition:color 200ms ease" style-hover="color:#F9F8F6">Our Story</a></li>
+          <li><a href="#menu" style="font-weight:300;font-size:14px;color:rgba(249,248,246,.70);text-decoration:none;transition:color 200ms ease" style-hover="color:#F9F8F6">Menu</a></li>
+          <li><a href="#journal" style="font-weight:300;font-size:14px;color:rgba(249,248,246,.70);text-decoration:none;transition:color 200ms ease" style-hover="color:#F9F8F6">Journal</a></li>
+          <li><a href="#reserve" style="font-weight:300;font-size:14px;color:rgba(249,248,246,.70);text-decoration:none;transition:color 200ms ease" style-hover="color:#F9F8F6">Reservations</a></li>
+          <li><a href="#faq" style="font-weight:300;font-size:14px;color:rgba(249,248,246,.70);text-decoration:none;transition:color 200ms ease" style-hover="color:#F9F8F6">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#F9F8F6;margin:0 0 18px">Hours</h3>
+        <div style="font-weight:300;font-size:14px;line-height:1.9;color:rgba(249,248,246,.70)">
+          <div>Mon–Fri: 8:00am – 6:00pm</div>
+          <div>Saturday: 7:30am – 7:00pm</div>
+          <div>Sunday: 7:30am – 5:00pm</div>
+          <div style="font-style:italic;font-family:'Libre Caslon Text',serif;color:rgba(249,248,246,.5);margin-top:6px">Kitchen closes 30 min early</div>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-weight:600;font-size:13px;letter-spacing:0.10em;text-transform:uppercase;color:#F9F8F6;margin:0 0 18px">Connect</h3>
+        <ul style="list-style:none;padding:0;margin:0 0 24px;display:flex;flex-direction:column;gap:12px">
+          <li><a href="https://instagram.com/matinalcafe" style="font-weight:300;font-size:14px;color:rgba(249,248,246,.70);text-decoration:none;transition:color 200ms ease" style-hover="color:#F9F8F6">Instagram</a></li>
+          <li><a href="https://facebook.com/matinalcafe" style="font-weight:300;font-size:14px;color:rgba(249,248,246,.70);text-decoration:none;transition:color 200ms ease" style-hover="color:#F9F8F6">Facebook</a></li>
+          <li><a href="#testimonials" style="font-weight:300;font-size:14px;color:rgba(249,248,246,.70);text-decoration:none;transition:color 200ms ease" style-hover="color:#F9F8F6">TripAdvisor</a></li>
+          <li><a href="#testimonials" style="font-weight:300;font-size:14px;color:rgba(249,248,246,.70);text-decoration:none;transition:color 200ms ease" style-hover="color:#F9F8F6">Google Reviews</a></li>
+        </ul>
+        <a href="#reserve" style="text-decoration:none;display:inline-flex;align-items:center;background:transparent;color:#F9F8F6;border:1px solid rgba(249,248,246,.6);font-weight:500;font-size:13px;text-transform:uppercase;letter-spacing:0.06em;padding:12px 24px;border-radius:2px;transition:all 250ms ease" style-hover="background:rgba(249,248,246,.10);border-color:#F9F8F6">Reserve a Table</a>
+      </div>
+    </div>
+    <div style="border-top:1px solid rgba(249,248,246,.15);margin-top:56px;padding-top:24px;text-align:center;font-weight:300;font-size:12px;color:rgba(249,248,246,.45)">
+      © 2026 Matinal Café &amp; Brunch · Saadiyat Cultural District, Abu Dhabi · <a href="#footer" style="color:rgba(249,248,246,.45);text-decoration:underline;text-underline-offset:2px">Privacy Policy</a> · <a href="#footer" style="color:rgba(249,248,246,.45);text-decoration:underline;text-underline-offset:2px">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;animate&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Behavior&quot;},&quot;mapEnabled&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Behavior&quot;}}">
+class Component extends DCLogic {
+  state = { navSolid: false, menuOpen: false, ti: 0, openFaq: -1, submitted: false };
+
+  menuItems = [
+    { cat: 'Coffee', title: 'The House Latte', img: window.__resources.menuLatte, alt: "Matinal's house latte in a hand-thrown ceramic cup — specialty coffee at Matinal Café, Saadiyat, Abu Dhabi", desc: 'Single-origin Ethiopian espresso, steamed organic oat milk, a whisper of cardamom. Served in a hand-thrown ceramic cup from a studio we\u2019ve worked with since we opened.', pairing: 'Pairs beautifully with our Morning Pastry Basket.', price: 'From AED 28' },
+    { cat: 'Brunch', title: 'The Garden Brunch', img: window.__resources.menuBrunch, alt: "Matinal's Garden Brunch — poached eggs, herbed labneh, sourdough, microgreens at Matinal Café Abu Dhabi", desc: 'Two soft-poached eggs with herbed labneh, roasted heirloom tomatoes, and a thick slice of house sourdough. Crowned with fresh microgreens and cold-pressed olive oil.', pairing: 'Best alongside our House Latte or Fresh Orange Juice.', price: 'AED 68' },
+    { cat: 'Bakery', title: 'Morning Pastry Basket', img: window.__resources.menuPastry, alt: "A morning pastry basket at Matinal Café — freshly baked croissants and seasonal pastry, Saadiyat, Abu Dhabi", desc: 'Our kitchen starts before 5am. This basket arrives with whatever the bakers are proudest of that morning — almost always a croissant, a pain au chocolat, and something seasonal we can\u2019t stop making.', pairing: 'Ask your server what\u2019s in today\u2019s basket.', price: 'AED 45' },
+    { cat: 'Savory', title: 'The Matinal Club', img: window.__resources.menuClub, alt: "The Matinal Club sandwich on house sourdough — fresh organic ingredients at Matinal Café Abu Dhabi", desc: 'Free-range chicken, smashed avocado, pickled cucumber, slow-roasted tomato, soft herb cream — layered between thick-cut house sourdough and pressed until it holds its own.', pairing: 'Served with house slaw and sweet potato crisps.', price: 'AED 78' },
+    { cat: 'Desserts', title: 'Fig & Honey Tart', img: window.__resources.menuTart, alt: "Matinal's handcrafted fig and honey tart — seasonal dessert at Matinal Café, Abu Dhabi", desc: 'Buttery almond cream tart shell, rose-blossom honey, fresh figs when in season. One of those things we had to put on the menu because guests wouldn\u2019t let us take it off.', pairing: 'Pairs perfectly with our Single Origin Pour-Over.', price: 'AED 42' }
+  ];
+
+  seasonalItems = [
+    { title: 'Watermelon Mint Cold Brew', desc: 'Cold-brewed Ethiopian blend, fresh watermelon juice, crushed mint, served over clear ice.' },
+    { title: 'Roasted Peach & Ricotta Toast', desc: 'Thick-cut sourdough, house ricotta, slow-roasted summer peaches, raw honey, toasted pine nuts.' },
+    { title: 'Tomato & Burrata Breakfast Salad', desc: 'Heritage tomatoes (three varieties), torn burrata, basil oil, fleur de sel.' },
+    { title: 'Lavender Lemonade', desc: 'House-made lavender syrup, fresh-squeezed lemon, still water. Good enough to order twice.' }
+  ];
+
+  journalItems = [
+    { cat: 'Coffee', read: '5 min read', title: 'The Story Behind Our House Blend', summary: 'We\u2019ve used the same roaster since before we opened. Here\u2019s why we made that choice — and what it actually means for what\u2019s in your cup.', img: window.__resources.journalCoffee, alt: 'Ethiopian Yirgacheffe coffee beans — the single-origin blend roasted for Matinal Café, Abu Dhabi' },
+    { cat: 'Slow Living', read: '7 min read', title: 'Why Slow Brunch Is the New Wellness', summary: 'We don\u2019t use the word \u201cwellness.\u201d But we do believe that sitting down for a long breakfast, without your phone, has more impact than most things you could spend that hour doing.', img: window.__resources.journalSlow, alt: 'A slow Sunday morning with coffee and a notebook — the Matinal philosophy of intentional mornings, Abu Dhabi' },
+    { cat: 'Sourcing', read: '6 min read', title: 'How We Choose What Goes on Your Plate', summary: 'Every ingredient at Matinal starts with a conversation. We visit our suppliers. We ask questions. Here\u2019s the list of producers we trust with your food.', img: window.__resources.journalSourcing, alt: 'Organic seasonal produce sourced by Matinal Café from regional UAE and Gulf farmers' }
+  ];
+
+  instaItems = [
+    { img: window.__resources.igCoffee, alt: 'Coffee closeup at Matinal Café, Abu Dhabi' },
+    { img: window.__resources.igBrunch, alt: 'Brunch plate at Matinal Café, Saadiyat' },
+    { img: window.__resources.igInterior, alt: 'Interior morning moment at Matinal Café' },
+    { img: window.__resources.igSeasonal, alt: 'Seasonal special at Matinal Café' },
+    { img: window.__resources.igBarista, alt: 'Barista candid at Matinal Café' },
+    { img: window.__resources.igStill, alt: 'Still life detail of ceramic cup at Matinal Café' }
+  ];
+
+  testimonials = [
+    { quote: "I've lived in Abu Dhabi for six years and this is the café I've been looking for the whole time. The coffee is exceptional, the brunch is thoughtful, and somehow they've created a room where two hours feels like twenty minutes.", name: '— Hana K. · Saadiyat Island, Abu Dhabi · Google Reviews' },
+    { quote: "The Garden Brunch changed how I think about eggs. I know how that sounds. But everything about it — the labneh, the herbs, the sourdough — made me understand that detail is not the same thing as fuss. This place has both perfectly calibrated.", name: '— Marcus T. · Al Maryah Island, Abu Dhabi · TripAdvisor' },
+    { quote: "We reserved for a birthday breakfast and they made the table beautiful without being asked. The pastry basket arrived with a handwritten card. It was the kind of gesture that turns a café visit into a memory.", name: '— Lena & Ahmed · Abu Dhabi · Instagram DM' }
+  ];
+
+  faqData = [
+    { q: 'Do you take reservations?', a: 'Yes, and we recommend them for weekend mornings and groups of four or more. Walk-ins are always welcome — we hold seats for drop-ins throughout the day.' },
+    { q: 'What type of coffee do you serve?', a: 'We work exclusively with single-origin beans from Ethiopia and Colombia, roasted locally by a partner roastery in Abu Dhabi. Our espresso, pour-overs, and cold brew rotate seasonally.' },
+    { q: 'Is your food suitable for dietary requirements?', a: 'Most of our brunch dishes can be adapted for vegetarian, vegan, or gluten-free requirements. Our menu notes common allergens. Please inform your server on arrival.' },
+    { q: 'Do you offer takeaway?', a: 'Yes — all drinks and most food items are available for takeaway. We use compostable packaging exclusively.' },
+    { q: 'Is there parking nearby?', a: 'Cultural District P3 is 3 minutes on foot and free on weekends. Valet available at the adjacent gallery building Thursday–Saturday.' },
+    { q: 'Can I book Matinal for a private event?', a: 'We host private breakfasts and brunch events for up to 20 guests on selected days. Email events@matinalcafe.com with your date.' },
+    { q: 'What are your most popular dishes?', a: 'The Garden Brunch and The House Latte together form what most guests consider the Matinal experience. The Fig & Honey Tart is our most photographed dish.' },
+    { q: 'Is there Wi-Fi?', a: 'Yes. The password is on your table card. We don\u2019t time-limit it. We trust you to be a good neighbour.' }
+  ];
+
+  componentDidMount() {
+    const animate = this.props.animate !== false;
+    const reveal = () => {
+      const els = document.querySelectorAll('[data-animate]');
+      if (!animate) { els.forEach(el => el.classList.add('visible')); return; }
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.15 });
+      els.forEach(el => io.observe(el));
+      this._io = io;
+    };
+    requestAnimationFrame(reveal);
+    this._onScroll = () => {
+      const solid = window.scrollY > 80;
+      if (solid !== this.state.navSolid) this.setState({ navSolid: solid });
+    };
+    window.addEventListener('scroll', this._onScroll, { passive: true });
+  }
+
+  componentWillUnmount() {
+    if (this._onScroll) window.removeEventListener('scroll', this._onScroll);
+    if (this._io) this._io.disconnect();
+  }
+
+  renderVals() {
+    const navSolid = this.state.navSolid;
+    const t = this.testimonials[this.state.ti] || this.testimonials[0];
+    const n = this.testimonials.length;
+    return {
+      navBg: navSolid ? '#F9F8F6' : 'transparent',
+      navBorder: navSolid ? '1px solid #E8E4DF' : '1px solid transparent',
+      navShadow: navSolid ? '0 2px 16px rgba(44,67,95,.06)' : 'none',
+      navLink: navSolid ? '#6B6661' : '#F9F8F6',
+      navLogo: navSolid ? '#2C435F' : '#F9F8F6',
+      navSub: navSolid ? '#9B9590' : 'rgba(249,248,246,.7)',
+      menuOpen: this.state.menuOpen,
+      menuAria: this.state.menuOpen ? 'true' : 'false',
+      toggleMenu: () => this.setState(s => ({ menuOpen: !s.menuOpen })),
+      closeMenu: () => this.setState({ menuOpen: false }),
+      menuItems: this.menuItems,
+      seasonalItems: this.seasonalItems,
+      journalItems: this.journalItems,
+      instaItems: this.instaItems,
+      tQuote: t.quote,
+      tName: t.name,
+      prevT: () => this.setState(s => ({ ti: (s.ti + n - 1) % n })),
+      nextT: () => this.setState(s => ({ ti: (s.ti + 1) % n })),
+      dots: this.testimonials.map((x, i) => ({ bg: i === this.state.ti ? '#2C435F' : '#D5CFC8', go: () => this.setState({ ti: i }), label: 'Show testimonial ' + (i + 1) })),
+      faqs: this.faqData.map((f, i) => ({ q: f.q, a: f.a, open: this.state.openFaq === i, aria: this.state.openFaq === i ? 'true' : 'false', sign: this.state.openFaq === i ? '\u00d7' : '+', toggle: () => this.setState(s => ({ openFaq: s.openFaq === i ? -1 : i })) })),
+      submitted: this.state.submitted,
+      notSubmitted: !this.state.submitted,
+      onSubmit: (e) => { e.preventDefault(); this.setState({ submitted: true }); },
+      imgError: (e) => { e.currentTarget.style.opacity = '0'; },
+      mapOn: this.props.mapEnabled !== false
+    };
+  }
+}
+</script>
+</body>
+</html>
